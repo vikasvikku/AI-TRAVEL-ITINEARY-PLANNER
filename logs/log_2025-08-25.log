@@ -1,0 +1,12 @@
+2025-08-25 22:58:22,484 - INFO - Initialized TravelPlanner instance
+2025-08-25 22:58:22,484 - INFO - City set successful
+2025-08-25 22:58:22,485 - INFO - Interests also set successfully..
+2025-08-25 22:58:22,485 - INFO - Gnerating itineary for Bangalore,Mysore,Mangalore,Udupi,Shivamogga and for interests : ['Cubbon park', '']
+2025-08-25 22:58:24,079 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-25 22:58:24,089 - INFO - Itineary generated sucesffully..
+2025-08-25 22:58:34,981 - INFO - Initialized TravelPlanner instance
+2025-08-25 22:58:34,981 - INFO - City set successful
+2025-08-25 22:58:34,984 - INFO - Interests also set successfully..
+2025-08-25 22:58:34,984 - INFO - Gnerating itineary for Bangalore,Mysore,Mangalore,Udupi,Shivamogga and for interests : ['Wild Life']
+2025-08-25 22:58:36,383 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2025-08-25 22:58:36,385 - INFO - Itineary generated sucesffully..
